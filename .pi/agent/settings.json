@@ -9,8 +9,5 @@
   "hideThinkingBlock": true,
   "compaction": {
     "enabled": true
-  },
-  "packages": [
-    "git:github.com/google/elephant-goldfish-model"
-  ]
+  }
 }
