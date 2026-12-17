@@ -9,5 +9,17 @@
   "hideThinkingBlock": true,
   "compaction": {
     "enabled": true
-  }
+  },
+  "npmCommand": [
+    "bun"
+  ],
+  "packages": [
+    {
+      "source": "git:github.com/mattpocock/skills",
+      "skills": [
+        "skills/engineering/*",
+        "skills/productivity/*"
+      ]
+    }
+  ]
 }

@@ -6,14 +6,13 @@ This machine is a sandboxed MicroVM guest called `box` running NixOS (`~/nix-tre
 
 When testing the Nix configuration, prefer using `nix eval` (option values, derivations, paths) instead of `nix build`/`nixos-rebuild switch`. Build wastes time and traffic.
 
-## No Heredoc
+## Always Answer in Simple English
 
-- You are absolutely forbidden to use heredoc pattern when working with files. Never use heredoc `bash` or `python` for reading, writing, and editing files. Always use tooling provided to you by the harness you're in. Always prefer `edit` over full unnecessary `write` pass to save tokens and reduce LoC churn.
+- Before writing your answer for me run it through the `/simple-english` skill. Make it easy to comprehend. Use concrete examples and avoid jargon / code keywords salad.
 
-## Harness Tooling Use
+## Review Order
 
-- For any inline comments and user facing strings ALWAYS use `/skill:simple-english`
-- Use `ponytail` skill heavily when deciding *how* to implement anything.
+- `/code-review` diffs `<fixed-point>...HEAD` only, so commit the work before reviewing it: commit the phase, review against the previous commit, then amend or fix up.
 
 ## Preferred Shell Programs
 
@@ -22,4 +21,5 @@ When testing the Nix configuration, prefer using `nix eval` (option values, deri
 ## Output Standards
 
 - Avoid superlatives and praise. Stop telling me I am absolutely right. Give me the cold hard truth.
+- For any inline comments and user facing strings ALWAYS use `/simple-english` skill
 - I am running fish shell on all of my systems. If you return ANY shell commands for **me** to run, make sure they are written in fish.
