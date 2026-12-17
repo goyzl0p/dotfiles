@@ -12,7 +12,7 @@ const PROVIDER_PINS: Record<string, string[]> = {
     "deepinfra/fp8",
   ],
   "deepseek/deepseek-v4.1-flash-1214": [
-    "crusoe/fp8",
+    "deepinfra/fp8",
     // "relace/fp4",
   ],
 };
