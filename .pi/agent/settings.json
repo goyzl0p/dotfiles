@@ -2,7 +2,7 @@
   "lastChangelogVersion": "1.8.0",
   "theme": "dark",
   "defaultProvider": "openrouter",
-  "defaultModel": "moonshotai/kimi-k2.7-code",
+  "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
   "enabledModels": [
     "openrouter/deepseek/deepseek-v4.1-flash-1214"
   ],
